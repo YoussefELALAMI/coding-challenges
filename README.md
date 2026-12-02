@@ -110,6 +110,7 @@ This repository contains my step-by-step solutions to various algorithmic and da
 | [0380-insert-delete-getrandom-o1](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0525-contiguous-array](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0525-contiguous-array/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
+| [0643-maximum-average-subarray-i](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0739-daily-temperatures](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0739-daily-temperatures/) | Medium |
 | [0853-car-fleet](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0853-car-fleet/) | Medium |
 | [1064-fixed-point](https://github.com/YoussefELALAMI/coding-challenges/tree/main/1064-fixed-point/) | Easy |
@@ -346,4 +347,8 @@ This repository contains my step-by-step solutions to various algorithmic and da
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0643-maximum-average-subarray-i/) | Easy |
 <!---LeetCode Topics End-->
