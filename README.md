@@ -69,12 +69,14 @@ This repository contains my step-by-step solutions to various algorithmic and da
 | [0169-majority-element](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0169-majority-element/) | Easy |
 | [0266-palindrome-permutation](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0266-palindrome-permutation/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0424-longest-repeating-character-replacement](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0525-contiguous-array](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0525-contiguous-array/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0161-one-edit-distance](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0161-one-edit-distance/) | Medium |
 | [0266-palindrome-permutation](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0266-palindrome-permutation/) | Easy |
+| [0424-longest-repeating-character-replacement](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0443-string-compression](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0443-string-compression/) | Medium |
 | [0796-rotate-string](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0796-rotate-string/) | Easy |
 ## Bit Manipulation
@@ -350,5 +352,6 @@ This repository contains my step-by-step solutions to various algorithmic and da
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0643-maximum-average-subarray-i/) | Easy |
 <!---LeetCode Topics End-->
