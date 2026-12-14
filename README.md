@@ -71,6 +71,7 @@ This repository contains my step-by-step solutions to various algorithmic and da
 | [0380-insert-delete-getrandom-o1](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0525-contiguous-array](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0525-contiguous-array/) | Medium |
+| [0567-permutation-in-string](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0567-permutation-in-string/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -78,6 +79,7 @@ This repository contains my step-by-step solutions to various algorithmic and da
 | [0266-palindrome-permutation](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0266-palindrome-permutation/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0443-string-compression](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0443-string-compression/) | Medium |
+| [0567-permutation-in-string](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0567-permutation-in-string/) | Medium |
 | [0796-rotate-string](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0796-rotate-string/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -95,6 +97,7 @@ This repository contains my step-by-step solutions to various algorithmic and da
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0443-string-compression](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0443-string-compression/) | Medium |
+| [0567-permutation-in-string](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0567-permutation-in-string/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/YoussefELALAMI/coding-challenges/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Array
@@ -353,5 +356,6 @@ This repository contains my step-by-step solutions to various algorithmic and da
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [0567-permutation-in-string](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0567-permutation-in-string/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0643-maximum-average-subarray-i/) | Easy |
 <!---LeetCode Topics End-->
