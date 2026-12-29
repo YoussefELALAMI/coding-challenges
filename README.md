@@ -119,6 +119,7 @@ This repository contains my step-by-step solutions to various algorithmic and da
 | [0643-maximum-average-subarray-i](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0739-daily-temperatures](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0739-daily-temperatures/) | Medium |
 | [0853-car-fleet](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0853-car-fleet/) | Medium |
+| [1004-max-consecutive-ones-iii](https://github.com/YoussefELALAMI/coding-challenges/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1064-fixed-point](https://github.com/YoussefELALAMI/coding-challenges/tree/main/1064-fixed-point/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -143,6 +144,7 @@ This repository contains my step-by-step solutions to various algorithmic and da
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [1004-max-consecutive-ones-iii](https://github.com/YoussefELALAMI/coding-challenges/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1064-fixed-point](https://github.com/YoussefELALAMI/coding-challenges/tree/main/1064-fixed-point/) | Easy |
 ## Database
 | Problem Name | Difficulty |
@@ -343,6 +345,7 @@ This repository contains my step-by-step solutions to various algorithmic and da
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0525-contiguous-array](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0525-contiguous-array/) | Medium |
+| [1004-max-consecutive-ones-iii](https://github.com/YoussefELALAMI/coding-challenges/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -362,4 +365,5 @@ This repository contains my step-by-step solutions to various algorithmic and da
 | [0424-longest-repeating-character-replacement](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0567-permutation-in-string/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0643-maximum-average-subarray-i/) | Easy |
+| [1004-max-consecutive-ones-iii](https://github.com/YoussefELALAMI/coding-challenges/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 <!---LeetCode Topics End-->
