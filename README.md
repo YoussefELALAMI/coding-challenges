@@ -175,6 +175,7 @@ This repository contains my step-by-step solutions to various algorithmic and da
 | [0145-binary-tree-postorder-traversal](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0155-min-stack/) | Medium |
+| [0232-implement-queue-using-stacks](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0739-daily-temperatures](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0739-daily-temperatures/) | Medium |
@@ -187,6 +188,7 @@ This repository contains my step-by-step solutions to various algorithmic and da
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0155-min-stack/) | Medium |
+| [0232-implement-queue-using-stacks](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -366,4 +368,8 @@ This repository contains my step-by-step solutions to various algorithmic and da
 | [0567-permutation-in-string](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0567-permutation-in-string/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/YoussefELALAMI/coding-challenges/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/YoussefELALAMI/coding-challenges/tree/main/0232-implement-queue-using-stacks/) | Easy |
 <!---LeetCode Topics End-->
